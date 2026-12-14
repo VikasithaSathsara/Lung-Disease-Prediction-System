@@ -1,6 +1,6 @@
-**Lung Disease Prediction System**
+**# Lung Disease Prediction System**
 
-##Overview
+## Overview
 
 The Lung Disease Prediction System is a deep learning-based image classification prototype designed to identify lung diseases from chest X-ray images. The system employs a custom Convolutional Neural Network (CNN) to classify images into four categories: COVID-19, Tuberculosis, Pneumonia, and Normal.
 
