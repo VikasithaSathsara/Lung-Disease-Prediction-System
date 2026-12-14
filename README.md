@@ -56,5 +56,7 @@ This project was developed for academic and research purposes only. It is not cl
 ## Author
 
 **Vikasitha Sathsara Dambure Liyanage**
+
 BSc (Hons) Computer Science
-University of Westminster, United Kingdom
+
+University of Westminster
