@@ -1,4 +1,4 @@
-Lung Disease Prediction System
+**Lung Disease Prediction System**
 
 ##Overview
 
