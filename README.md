@@ -31,8 +31,6 @@ The proposed model consists of multiple convolutional and max-pooling layers des
 
 ## Results and Performance
 
-## Results and Performance
-
 The developed CNN model achieved an overall test accuracy of
 **90.38%** on 634 test images, with a weighted-average
 precision of **92%**, recall of **90%**, and F1-score of **91%**.
