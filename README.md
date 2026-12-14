@@ -15,7 +15,7 @@ This project was developed as part of the Applied Artificial Intelligence module
 - Image preprocessing and normalization.
 - Data augmentation to improve model generalization.
 - Class weighting to address dataset imbalance.
--Early stopping and adaptive learning rate reduction.
+- Early stopping and adaptive learning rate reduction.
 - Model evaluation using accuracy, precision, recall, and F1-score.
 - Visualization of actual and predicted disease categories.
 
@@ -23,7 +23,7 @@ This project was developed as part of the Applied Artificial Intelligence module
 
 The system follows a structured deep learning pipeline, beginning with dataset preparation, data splitting, and image preprocessing. Data augmentation is applied to the training images to improve model generalization. A custom CNN model is then constructed, trained, and evaluated before being used for disease classification.
 
-<img width="1448" height="1086" alt="Machine Learning Chest X-Ray Workflow" src="https://github.com/user-attachments/assets/1677e5b6-bd1e-4a6a-8ed2-10a14135bbd4" />
+![System Workflow](image/workflow.png)
 
 ## Model Architecture
 
@@ -31,15 +31,32 @@ The proposed model consists of multiple convolutional and max-pooling layers des
 
 ## Results and Performance
 
-The developed CNN model achieved an overall test accuracy of 90.38% on 634 test images, with a weighted-average precision of 92%, recall of 90%, and F1-score of 91%.
+## Results and Performance
+
+The developed CNN model achieved an overall test accuracy of
+**90.38%** on 634 test images, with a weighted-average
+precision of **92%**, recall of **90%**, and F1-score of **91%**.
 
 The experimental results demonstrate the potential of deep learning techniques for automated medical image classification while highlighting opportunities for further model optimization and validation.
+
+## Technologies Used
+
+- Python
+- TensorFlow and Keras
+- Scikit-learn
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+- Google Colaboratory
 
 ## Disclaimer
 
 This project was developed for academic and research purposes only. It is not clinically validated and is not intended to replace professional medical diagnosis.
 
 ## Author
-Vikasitha Sathsara Dambure Liyanage
-BSc (Hons) Computer Science Undergraduate
-University of Westminster
+
+**Vikasitha Sathsara Dambure Liyanage**
+
+BSc (Hons) Computer Science – First Class Honours
+
+University of Westminster, United Kingdom
