@@ -44,7 +44,6 @@ The experimental results demonstrate the potential of deep learning techniques f
 - Scikit-learn
 - NumPy
 - Matplotlib
-- Jupyter Notebook
 - Google Colaboratory
 
 ## Disclaimer
