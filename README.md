@@ -1,4 +1,4 @@
-**# Lung Disease Prediction System**
+# Lung Disease Prediction System
 
 ## Overview
 
@@ -22,6 +22,7 @@ This project was developed as part of the Applied Artificial Intelligence module
 ## System Workflow
 
 The system follows a structured deep learning pipeline, beginning with dataset preparation, data splitting, and image preprocessing. Data augmentation is applied to the training images to improve model generalization. A custom CNN model is then constructed, trained, and evaluated before being used for disease classification.
+
 <img width="1448" height="1086" alt="Machine Learning Chest X-Ray Workflow" src="https://github.com/user-attachments/assets/1677e5b6-bd1e-4a6a-8ed2-10a14135bbd4" />
 
 ## Model Architecture
