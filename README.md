@@ -23,7 +23,7 @@ This project was developed as part of the Applied Artificial Intelligence module
 
 The system follows a structured deep learning pipeline, beginning with dataset preparation, data splitting, and image preprocessing. Data augmentation is applied to the training images to improve model generalization. A custom CNN model is then constructed, trained, and evaluated before being used for disease classification.
 
-![System Workflow](image/workflow.png)
+![System Workflow](workflow.png)
 
 ## Model Architecture
 
@@ -56,7 +56,5 @@ This project was developed for academic and research purposes only. It is not cl
 ## Author
 
 **Vikasitha Sathsara Dambure Liyanage**
-
-BSc (Hons) Computer Science – First Class Honours
-
+BSc (Hons) Computer Science
 University of Westminster, United Kingdom
